@@ -1,3 +1,5 @@
+
+
 # SmartKiln Beta
 
 ![smart-kiln-hardware-header](docs/images/smart-kiln-hardware-header.png)
@@ -75,8 +77,6 @@ $ mv .env.example .env
 ```
 
 Look over the .env configuration and ensure that all the settings are correct. The only section you have to worry about if you only intend to install the required dependencies are the hardware versions. There are instructions below for configuring and correctly setting your version numbers.
-
-Please follow, in full, each section below to set up your hardware and the SmartKiln software.
 
 </details>
 
@@ -172,10 +172,10 @@ Used for keeping everything alive after reboots or bugs happen
 
 #### Node Modules
 
-That all for required dependencies! Run the following command and move onto the usage section.
+That's all for required dependencies! Run the following command and move onto the usage section.
 
 ```
-    $ npm install
+$ npm install
 ```
 
 <br/>
